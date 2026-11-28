@@ -137,5 +137,14 @@ Citation
 If you use **LKdTree** in your research, software, or publications, please cite it appropriately.  
 
 ```
-To be added
+@ARTICLE{11792584,
+  author={Alamanos, Ioannis and Tzafestas, Costas S.},
+  journal={IEEE Robotics and Automation Letters}, 
+  title={Live KD-Tree: A High Performance, Incrementally Updatable Kd-Tree for Real-Time Applications}, 
+  year={2027},
+  volume={12},
+  number={1},
+  pages={153-160},
+  keywords={Trees (botanical);Vegetation;Timing;Octrees;Real-time systems;Indexing;Laser radar;Pediatrics;Spatial indexes;Simultaneous localization and mapping;Mapping;SLAM;field robots},
+  doi={10.1109/LRA.2026.3752366}}
 ```
